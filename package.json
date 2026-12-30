@@ -1,0 +1,16 @@
+{
+  "name": "memvault-drive",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.12.1",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "build": "pnpm --filter @memvault/api build && pnpm --filter @memvault/worker typecheck",
+    "test": "node --experimental-strip-types --test tests/security.test.ts tests/artifacts.test.ts tests/worker.test.ts",
+    "test:integration": "pnpm --filter @memvault/api test:integration",
+    "dev:api": "pnpm --filter @memvault/api dev",
+    "dev:worker": "pnpm --filter @memvault/worker dev",
+    "db:migrate": "pnpm --filter @memvault/api migrate"
+  },
+  "type": "module"
+}

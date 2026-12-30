@@ -1,0 +1,12 @@
+name = "memvault-drive-transfer"
+main = "src/index.ts"
+compatibility_date = "2026-12-30"
+workers_dev = true
+
+[vars]
+SOURCE_ALLOWED_HOSTS = ""
+MAX_ARTIFACT_BYTES = "26214400"
+
+[[r2_buckets]]
+binding = "ARTIFACTS"
+bucket_name = "memvault-drive-dev"
